@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Corner - Restaurant Menu</title>
+
+    <style>
+        /* General Page Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #fafafa;
+        }
+
+        /* Internal CSS for Menu Table Heading */
+        #menu-heading {
+            color: #ffffff;
+            background-color: #d35400;
+            font-size: 24px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f39c12;
+            color: white;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 15px;
+            border: 1px solid #ddd;
+            max-width: 400px;
+        }
+
+        /* Paragraph & Footer Styling (Merged in single file) */
+        p {
+            color: #444444;
+            background-color: #fff8e7;
+            font-size: 16px;
+            padding: 8px;
+            border-radius: 4px;
+        }
+
+        footer {
+            color: #ffffff;
+            background-color: #333333;
+            font-size: 14px;
+            text-align: center;
+            padding: 15px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Inline CSS for Restaurant Heading -->
+        <h1 style="color: #ffffff; background-color: #c0392b; font-size: 36px; text-align: center; padding: 15px;">
+            Food Corner
+        </h1>
+        <p>Welcome to Food Corner! Serving fresh, delicious, and hygienic fast food and beverages since 2015.</p>
+    </header>
+
+    <main>
+        <h2 id="menu-heading">Our Menu</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Pizza</td>
+                    <td>Main Course</td>
+                    <td>₹250</td>
+                </tr>
+                <tr>
+                    <td>Burger</td>
+                    <td>Fast Food</td>
+                    <td>₹150</td>
+                </tr>
+                <tr>
+                    <td>Pasta</td>
+                    <td>Main Course</td>
+                    <td>₹200</td>
+                </tr>
+                <tr>
+                    <td>Cold Coffee</td>
+                    <td>Beverage</td>
+                    <td>₹100</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>Chef's Special Items</h3>
+        <ul>
+            <li>Paneer Tikka Cheese Burst Pizza</li>
+            <li>Crispy Double Decker Veggie Burger</li>
+            <li>Hazelnut Cold Coffee with Ice Cream</li>
+        </ul>
+
+        <img src="https://via.placeholder.com/400x200?text=Food+Corner+Restaurant" alt="Food Corner" style="display: block; margin: 15px 0;">
+
+        <p><a href="https://maps.google.com" target="_blank">Visit Us</a> at Main Market, New Delhi.</p>
+
+        <h3>Customer Feedback</h3>
+        <form onsubmit="submitFeedback(event)">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required style="width: 95%; margin-bottom: 10px;"><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required style="width: 95%; margin-bottom: 10px;"><br>
+
+            <label>Rating:</label><br>
+            <input type="radio" id="r5" name="rating" value="5" required> <label for="r5">5 (Excellent)</label>
+            <input type="radio" id="r4" name="rating" value="4"> <label for="r4">4 (Good)</label>
+            <input type="radio" id="r3" name="rating" value="3"> <label for="r3">3 (Average)</label><br><br>
+
+            <label for="feedback">Feedback:</label><br>
+            <textarea id="feedback" name="feedback" rows="4" style="width: 95%; margin-bottom: 10px;"></textarea><br>
+
+            <button type="submit" style="background-color: #27ae60; color: white; padding: 8px 15px; border: none; cursor: pointer;">
+                Submit Feedback
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2026 Food Corner Restaurant. All Rights Reserved.
+    </footer>
+
+    <script>
+        function submitFeedback(event) {
+            event.preventDefault();
+            const userName = document.getElementById('name').value;
+            alert('Thank you for your feedback, ' + userName + '!');
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
